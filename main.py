@@ -15,6 +15,8 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     dst = os.path.join(out_dir, "entry.png")
     shutil.copyfile(src, dst)
+    if os.path.getsize(dst) != os.path.getsize(src):
+        raise SystemExit("entry.png copy incomplete: size mismatch")
     os.chmod(dst, 0o644)
 
 
