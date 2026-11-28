@@ -26,23 +26,23 @@ SANS = FONT_DIR + "DejaVuSans.ttf"
 STORIES = [
     ("Russia's 150-drone night over Ukraine",
      "Over 150 drones launched overnight; Zelenskyy warns of a major strike "
-     "on the power grid; Estonia scrambles NATO jets.",
+     "on the power grid.",
      (31, 78, 121)),
     ("EU summit ends with no budget deal",
      "Leaders fail to agree the 2028-2034 budget after 12+ hours; a 45bn euro "
      "Ukraine loan is deferred to December.",
      (168, 50, 50)),
     ("A new chief for the European Central Bank",
-     "EU leaders pick Pablo Hernandez de Cos to succeed Christine Lagarde; "
-     "he takes over in February.",
+     "EU leaders pick Pablo Hernandez de Cos to succeed Lagarde, "
+     "who steps down early in February.",
      (31, 122, 109)),
     ("New Zealand's election ends in deadlock",
      "Final count: the ruling coalition wins 65 of 130 seats, one short; the "
      "centrist Opportunity Party holds the balance of power.",
      (183, 121, 31)),
     ("Congo Ebola outbreak passes 12,000 cases",
-     "12,021 infections and 5,904 deaths; fighting in Ituri forces health "
-     "workers to pull back.",
+     "Health officials count 12,021 infections and 5,904 deaths; fighting "
+     "in Ituri forces health workers to pull back.",
      (91, 74, 138)),
     ("Trump calls GDP figures \u2018fake\u2019",
      "He demands a probe of the Commerce Department after growth was revised "
